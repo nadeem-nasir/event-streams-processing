@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33829.357
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E4192966-40CF-4175-A998-96CBFB717252}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "infra", "infra", "{70EB6334-A875-4B66-A8A5-656DC9CA0A31}"
+	ProjectSection(SolutionItems) = preProject
+		infra\mktg-showcase-event-stream-processing-dev-deployment-scripts.ps1 = infra\mktg-showcase-event-stream-processing-dev-deployment-scripts.ps1
+		infra\mktg-showcase-event-stream-processing-main-dev.bicepparam = infra\mktg-showcase-event-stream-processing-main-dev.bicepparam
+		infra\mktg-showcase-event-stream-processing-main.bicep = infra\mktg-showcase-event-stream-processing-main.bicep
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "deploy", "deploy", "{0427A934-E3B0-41AC-9DF1-A3FDA5E621D0}"
+	ProjectSection(SolutionItems) = preProject
+		deploy\build.yaml = deploy\build.yaml
+		deploy\pipeline.yaml = deploy\pipeline.yaml
+		deploy\release.yaml = deploy\release.yaml
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AzureFuncs.EventStreamsProcessingFunctions", "src\AzureFuncs.EventStreamsProcessingFunctions\AzureFuncs.EventStreamsProcessingFunctions.csproj", "{E421DEBA-2608-4393-B2B1-B4CE05E59888}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "doc", "doc", "{BA1E7D77-F175-4726-96A2-28BF9956F9BA}"
+	ProjectSection(SolutionItems) = preProject
+		doc\README.md = doc\README.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "templates", "templates", "{0FCF419B-C63E-40A9-94E3-5385CF634CE9}"
+	ProjectSection(SolutionItems) = preProject
+		infra\templates\cosmos-db.bicep = infra\templates\cosmos-db.bicep
+		infra\templates\event-hubs.bicep = infra\templates\event-hubs.bicep
+		infra\templates\function-app-settings.bicep = infra\templates\function-app-settings.bicep
+		infra\templates\function-app.bicep = infra\templates\function-app.bicep
+		infra\templates\hosting-plan.bicep = infra\templates\hosting-plan.bicep
+		infra\templates\key-vault.bicep = infra\templates\key-vault.bicep
+		infra\templates\storage-account.bicep = infra\templates\storage-account.bicep
+		infra\templates\storage-accounts-role-assignments.bicep = infra\templates\storage-accounts-role-assignments.bicep
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E421DEBA-2608-4393-B2B1-B4CE05E59888}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E421DEBA-2608-4393-B2B1-B4CE05E59888}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E421DEBA-2608-4393-B2B1-B4CE05E59888}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E421DEBA-2608-4393-B2B1-B4CE05E59888}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E421DEBA-2608-4393-B2B1-B4CE05E59888} = {E4192966-40CF-4175-A998-96CBFB717252}
+		{0FCF419B-C63E-40A9-94E3-5385CF634CE9} = {70EB6334-A875-4B66-A8A5-656DC9CA0A31}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B0F08C88-9E92-43F0-A618-93865FB4BBBF}
+	EndGlobalSection
+EndGlobal
